@@ -21,7 +21,7 @@ subscription.
 
   * [Continuous Deployment](Continuous-deployment)
 
-* [Architecture](Architecture)
+* [Architecture](Solution-overview)
 
 * [Extending Quiz App Template](Taking-it-further)
 
